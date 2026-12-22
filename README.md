@@ -12,6 +12,18 @@ A aplicação utiliza o Google Gemini para interpretar as informações fornecid
 - **Resumo:** síntese do problema relatado.
 - **Justificativa:** explicação da classificação sugerida.
 
+## 🎥 Entrega e demonstração
+
+**Vídeo de demonstração:**
+
+[Assistir ao vídeo no YouTube](https://youtu.be/RovyaD1DG44)
+
+**Relatório de execução:**
+
+[RELATORIO_EXECUCAO.md](https://github.com/anderson-ribeiro84/classificador-chamados/blob/9a87635769a6ca0d1a292c69253ba1e370fb5d85/RELATORIO_EXECUCAO.md)
+
+**Versão entregue:** Avançado (`p0-avancado`).
+
 ## 2. Objetivo
 
 O projeto busca demonstrar como modelos de linguagem podem auxiliar no processo de triagem de chamados de suporte, transformando descrições livres em informações organizadas e facilitando a análise inicial das ocorrências.
@@ -85,6 +97,7 @@ P0/
 ├── Dockerfile
 ├── teste_gemini.py
 ├── teste_servico.py
+├── RELATORIO_EXECUCAO.md
 └── README.md
 ```
 
@@ -344,16 +357,17 @@ O desenvolvimento foi organizado de forma incremental, contemplando três nívei
 - **Intermediário:** modularização do código, separação de responsabilidades, configuração de credenciais por variáveis de ambiente, tratamento de falhas de comunicação e implementação de testes automatizados.
 - **Avançado:** ampliação das configurações do modelo por variáveis de ambiente, incluindo temperatura e limite máximo de tokens; implementação de registros de execução (*logs*); aprimoramento do tratamento de erros; ampliação dos testes automatizados e validação em ambiente limpo.
 
-O projeto mantém seu histórico de desenvolvimento por meio do Git e do GitHub, com identificação das etapas por tags e integração de alterações por meio de branch e Pull Request.
+O projeto mantém seu histórico de desenvolvimento por meio do Git e do GitHub, com identificação das etapas por tags e integração de alterações por meio de branches e Pull Requests.
 
-As etapas já identificadas no repositório são:
+As etapas concluídas estão identificadas no repositório pelas seguintes tags:
 
 - `p0-basico`
 - `p0-intermediario`
+- `p0-avancado`
 
-A tag `p0-avancado` será criada após a conclusão e validação da respectiva etapa.
+A versão Avançada representa a entrega final deste projeto, reunindo as melhorias implementadas ao longo das três etapas.
 
-O objetivo dessa organização é preservar a evolução do código e permitir a identificação das entregas correspondentes a cada nível do projeto.
+O histórico permite acompanhar a evolução do código e identificar as entregas correspondentes a cada nível do projeto.
 
 ---
 
